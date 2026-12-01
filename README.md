@@ -1,17 +1,17 @@
-<table>
-<tr>
-<td width="58%" valign="top">
+<div align="center">
 <h1>Solar Inverter Fault Diagnosis</h1>
 <p><strong>Forensic replication, leakage audit, and leak-free benchmark</strong></p>
-<p><code>100 kHz → 10 kHz</code> · <code>5-Class Fault Diagnosis</code> · <code>0% Leakage Audit</code> · <code>PyTorch</code></p>
-<p>Independent replication of the IEEE GreenTech 2026 five-class solar-inverter fault dataset, built from the distributed MATLAB stream rather than from the published summary. The audit resolves the 100 kHz acquisition grid, reconstructs the exact fault-active intervals, quantifies the overlapping-window leakage in the paper-matched protocol, and retrains LSTM, Bi-LSTM, and CNN-LSTM under identical settings. The leak-free C2b result is the primary benchmark: Bi-LSTM 97.99% accuracy, LSTM 97.71%, CNN-LSTM 96.45%, with 0.00% train/validation overlap.</p>
+</div>
+
+<p align="center">
+  <img src="assets/hero_3d_network.svg" alt="3D Monochrome Deep Sequence Architecture" width="720" />
+</p>
+
+<p align="center"><code>100 kHz → 10 kHz</code> · <code>5-Class Fault Diagnosis</code> · <code>0% Leakage Audit</code> · <code>PyTorch</code></p>
+
+Independent replication of the IEEE GreenTech 2026 five-class solar-inverter fault dataset, built from the distributed MATLAB stream rather than from the published summary. The audit resolves the 100 kHz acquisition grid, reconstructs the exact fault-active intervals, quantifies the overlapping-window leakage in the paper-matched protocol, and retrains LSTM, Bi-LSTM, and CNN-LSTM under identical settings. The leak-free C2b result is the primary benchmark: Bi-LSTM 97.99% accuracy, LSTM 97.71%, CNN-LSTM 96.45%, with 0.00% train/validation overlap.
+
 <p><code>IEEE GreenTech 2026</code> · DOI <code>10.1109/GreenTech68285.2026.11471570</code> · Dataset <code>Zenodo 19463598</code></p>
-</td>
-<td width="42%" align="right" valign="top">
-<img src="assets/hero_3d_network.svg" width="380" alt="Isometric four-plane neural network: input 100 by 11, Conv1D features, LSTM or Bi-LSTM, and a five-class fault head, with white current pulses flowing from top to bottom.">
-</td>
-</tr>
-</table>
 
 ---
 
