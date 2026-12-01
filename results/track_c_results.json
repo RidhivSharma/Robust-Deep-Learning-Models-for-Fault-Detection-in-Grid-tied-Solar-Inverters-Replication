@@ -1,0 +1,2332 @@
+{
+  "generated_utc": "2026-12-01T13:08:58.479584+00:00",
+  "track": "C_true_fault_active",
+  "device": {
+    "name": "NVIDIA GeForce GTX 1650",
+    "vram_gib": 3.999755859375,
+    "torch_version": "2.11.0+cu128",
+    "cuda_version": "12.8"
+  },
+  "source": {
+    "mat_path": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\data\\raw\\combined_test_dataset found by me on zondo.mat",
+    "interval_map": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\results\\fault_intervals.json",
+    "cached_streams": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\data\\processed\\track_c\\class_streams.npy",
+    "cache_time": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\data\\processed\\track_c\\time.npy"
+  },
+  "fault_intervals": {
+    "0": {
+      "class_name": "Normal",
+      "intervals": [
+        {
+          "t_start_s": 6.0000100000000005,
+          "t_end_s": 18.0
+        }
+      ]
+    },
+    "1": {
+      "class_name": "SLG A-G",
+      "intervals": [
+        {
+          "t_start_s": 6.00006,
+          "t_end_s": 8.00036
+        },
+        {
+          "t_start_s": 9.000060000000001,
+          "t_end_s": 11.00036
+        },
+        {
+          "t_start_s": 16.00006,
+          "t_end_s": 18.0
+        }
+      ]
+    },
+    "2": {
+      "class_name": "SLG B-G",
+      "intervals": [
+        {
+          "t_start_s": 6.0000100000000005,
+          "t_end_s": 8.00703
+        },
+        {
+          "t_start_s": 9.000010000000001,
+          "t_end_s": 11.00703
+        },
+        {
+          "t_start_s": 16.00001,
+          "t_end_s": 18.0
+        }
+      ]
+    },
+    "3": {
+      "class_name": "SLG C-G",
+      "intervals": [
+        {
+          "t_start_s": 6.0000100000000005,
+          "t_end_s": 8.00369
+        },
+        {
+          "t_start_s": 9.000010000000001,
+          "t_end_s": 11.00369
+        },
+        {
+          "t_start_s": 16.00001,
+          "t_end_s": 18.0
+        }
+      ]
+    },
+    "4": {
+      "class_name": "Three-phase A-B-C",
+      "intervals": [
+        {
+          "t_start_s": 6.0000100000000005,
+          "t_end_s": 7.142440000000001
+        },
+        {
+          "t_start_s": 8.000010000000001,
+          "t_end_s": 9.231060000000001
+        },
+        {
+          "t_start_s": 11.000010000000001,
+          "t_end_s": 18.0
+        }
+      ]
+    }
+  },
+  "dataset_pools": {
+    "C1": {
+      "windows": 196918,
+      "per_class": {
+        "0": 59995,
+        "1": 29989,
+        "2": 30057,
+        "3": 30023,
+        "4": 46854
+      },
+      "segments": {
+        "0": [
+          {
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 18.0,
+            "sample_start": 600001,
+            "sample_end_exclusive": 1800000,
+            "n_samples": 1199999,
+            "windows": 59995
+          }
+        ],
+        "1": [
+          {
+            "t_start_s": 6.00006,
+            "t_end_s": 8.00036,
+            "sample_start": 600006,
+            "sample_end_exclusive": 800036,
+            "n_samples": 200030,
+            "windows": 9997
+          },
+          {
+            "t_start_s": 9.000060000000001,
+            "t_end_s": 11.00036,
+            "sample_start": 900006,
+            "sample_end_exclusive": 1100036,
+            "n_samples": 200030,
+            "windows": 9997
+          },
+          {
+            "t_start_s": 16.00006,
+            "t_end_s": 18.0,
+            "sample_start": 1600006,
+            "sample_end_exclusive": 1800000,
+            "n_samples": 199994,
+            "windows": 9995
+          }
+        ],
+        "2": [
+          {
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 8.00703,
+            "sample_start": 600001,
+            "sample_end_exclusive": 800703,
+            "n_samples": 200702,
+            "windows": 10031
+          },
+          {
+            "t_start_s": 9.000010000000001,
+            "t_end_s": 11.00703,
+            "sample_start": 900001,
+            "sample_end_exclusive": 1100703,
+            "n_samples": 200702,
+            "windows": 10031
+          },
+          {
+            "t_start_s": 16.00001,
+            "t_end_s": 18.0,
+            "sample_start": 1600001,
+            "sample_end_exclusive": 1800000,
+            "n_samples": 199999,
+            "windows": 9995
+          }
+        ],
+        "3": [
+          {
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 8.00369,
+            "sample_start": 600001,
+            "sample_end_exclusive": 800369,
+            "n_samples": 200368,
+            "windows": 10014
+          },
+          {
+            "t_start_s": 9.000010000000001,
+            "t_end_s": 11.00369,
+            "sample_start": 900001,
+            "sample_end_exclusive": 1100369,
+            "n_samples": 200368,
+            "windows": 10014
+          },
+          {
+            "t_start_s": 16.00001,
+            "t_end_s": 18.0,
+            "sample_start": 1600001,
+            "sample_end_exclusive": 1800000,
+            "n_samples": 199999,
+            "windows": 9995
+          }
+        ],
+        "4": [
+          {
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 7.142440000000001,
+            "sample_start": 600001,
+            "sample_end_exclusive": 714244,
+            "n_samples": 114243,
+            "windows": 5708
+          },
+          {
+            "t_start_s": 8.000010000000001,
+            "t_end_s": 9.231060000000001,
+            "sample_start": 800001,
+            "sample_end_exclusive": 923106,
+            "n_samples": 123105,
+            "windows": 6151
+          },
+          {
+            "t_start_s": 11.000010000000001,
+            "t_end_s": 18.0,
+            "sample_start": 1100001,
+            "sample_end_exclusive": 1800000,
+            "n_samples": 699999,
+            "windows": 34995
+          }
+        ]
+      }
+    },
+    "C2": {
+      "windows": 19637,
+      "per_class": {
+        "0": 5995,
+        "1": 2987,
+        "2": 2993,
+        "3": 2989,
+        "4": 4673
+      },
+      "segments": {
+        "0": [
+          {
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 18.0,
+            "sample_start": 60001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 119999,
+            "windows": 5995
+          }
+        ],
+        "1": [
+          {
+            "t_start_s": 6.00006,
+            "t_end_s": 8.00036,
+            "sample_start": 60001,
+            "sample_end_exclusive": 80004,
+            "n_samples": 20003,
+            "windows": 996
+          },
+          {
+            "t_start_s": 9.000060000000001,
+            "t_end_s": 11.00036,
+            "sample_start": 90001,
+            "sample_end_exclusive": 110004,
+            "n_samples": 20003,
+            "windows": 996
+          },
+          {
+            "t_start_s": 16.00006,
+            "t_end_s": 18.0,
+            "sample_start": 160001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 19999,
+            "windows": 995
+          }
+        ],
+        "2": [
+          {
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 8.00703,
+            "sample_start": 60001,
+            "sample_end_exclusive": 80071,
+            "n_samples": 20070,
+            "windows": 999
+          },
+          {
+            "t_start_s": 9.000010000000001,
+            "t_end_s": 11.00703,
+            "sample_start": 90001,
+            "sample_end_exclusive": 110071,
+            "n_samples": 20070,
+            "windows": 999
+          },
+          {
+            "t_start_s": 16.00001,
+            "t_end_s": 18.0,
+            "sample_start": 160001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 19999,
+            "windows": 995
+          }
+        ],
+        "3": [
+          {
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 8.00369,
+            "sample_start": 60001,
+            "sample_end_exclusive": 80037,
+            "n_samples": 20036,
+            "windows": 997
+          },
+          {
+            "t_start_s": 9.000010000000001,
+            "t_end_s": 11.00369,
+            "sample_start": 90001,
+            "sample_end_exclusive": 110037,
+            "n_samples": 20036,
+            "windows": 997
+          },
+          {
+            "t_start_s": 16.00001,
+            "t_end_s": 18.0,
+            "sample_start": 160001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 19999,
+            "windows": 995
+          }
+        ],
+        "4": [
+          {
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 7.142440000000001,
+            "sample_start": 60001,
+            "sample_end_exclusive": 71425,
+            "n_samples": 11424,
+            "windows": 567
+          },
+          {
+            "t_start_s": 8.000010000000001,
+            "t_end_s": 9.231060000000001,
+            "sample_start": 80001,
+            "sample_end_exclusive": 92311,
+            "n_samples": 12310,
+            "windows": 611
+          },
+          {
+            "t_start_s": 11.000010000000001,
+            "t_end_s": 18.0,
+            "sample_start": 110001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 69999,
+            "windows": 3495
+          }
+        ]
+      }
+    },
+    "C2b": {
+      "train_windows": 15632,
+      "val_windows": 3885,
+      "train_per_class": {
+        "0": 4790,
+        "1": 2372,
+        "2": 2376,
+        "3": 2374,
+        "4": 3720
+      },
+      "val_per_class": {
+        "0": 1196,
+        "1": 588,
+        "2": 588,
+        "3": 588,
+        "4": 925
+      },
+      "segments": {
+        "0": [
+          {
+            "segment": 1,
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 18.0,
+            "sample_start": 60001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 119999,
+            "split_sample": 156000,
+            "split_time_s": 15.600000000000001,
+            "guard_samples": 100,
+            "train_sample_range": [
+              60001,
+              155900
+            ],
+            "val_sample_range": [
+              156000,
+              180000
+            ],
+            "windows_train": 4790,
+            "windows_val": 1196
+          }
+        ],
+        "1": [
+          {
+            "segment": 1,
+            "t_start_s": 6.00006,
+            "t_end_s": 8.00036,
+            "sample_start": 60001,
+            "sample_end_exclusive": 80004,
+            "n_samples": 20003,
+            "split_sample": 76003,
+            "split_time_s": 7.600300000000001,
+            "guard_samples": 100,
+            "train_sample_range": [
+              60001,
+              75903
+            ],
+            "val_sample_range": [
+              76003,
+              80004
+            ],
+            "windows_train": 791,
+            "windows_val": 196
+          },
+          {
+            "segment": 2,
+            "t_start_s": 9.000060000000001,
+            "t_end_s": 11.00036,
+            "sample_start": 90001,
+            "sample_end_exclusive": 110004,
+            "n_samples": 20003,
+            "split_sample": 106003,
+            "split_time_s": 10.6003,
+            "guard_samples": 100,
+            "train_sample_range": [
+              90001,
+              105903
+            ],
+            "val_sample_range": [
+              106003,
+              110004
+            ],
+            "windows_train": 791,
+            "windows_val": 196
+          },
+          {
+            "segment": 3,
+            "t_start_s": 16.00006,
+            "t_end_s": 18.0,
+            "sample_start": 160001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 19999,
+            "split_sample": 176000,
+            "split_time_s": 17.6,
+            "guard_samples": 100,
+            "train_sample_range": [
+              160001,
+              175900
+            ],
+            "val_sample_range": [
+              176000,
+              180000
+            ],
+            "windows_train": 790,
+            "windows_val": 196
+          }
+        ],
+        "2": [
+          {
+            "segment": 1,
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 8.00703,
+            "sample_start": 60001,
+            "sample_end_exclusive": 80071,
+            "n_samples": 20070,
+            "split_sample": 76057,
+            "split_time_s": 7.605700000000001,
+            "guard_samples": 100,
+            "train_sample_range": [
+              60001,
+              75957
+            ],
+            "val_sample_range": [
+              76057,
+              80071
+            ],
+            "windows_train": 793,
+            "windows_val": 196
+          },
+          {
+            "segment": 2,
+            "t_start_s": 9.000010000000001,
+            "t_end_s": 11.00703,
+            "sample_start": 90001,
+            "sample_end_exclusive": 110071,
+            "n_samples": 20070,
+            "split_sample": 106057,
+            "split_time_s": 10.6057,
+            "guard_samples": 100,
+            "train_sample_range": [
+              90001,
+              105957
+            ],
+            "val_sample_range": [
+              106057,
+              110071
+            ],
+            "windows_train": 793,
+            "windows_val": 196
+          },
+          {
+            "segment": 3,
+            "t_start_s": 16.00001,
+            "t_end_s": 18.0,
+            "sample_start": 160001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 19999,
+            "split_sample": 176000,
+            "split_time_s": 17.6,
+            "guard_samples": 100,
+            "train_sample_range": [
+              160001,
+              175900
+            ],
+            "val_sample_range": [
+              176000,
+              180000
+            ],
+            "windows_train": 790,
+            "windows_val": 196
+          }
+        ],
+        "3": [
+          {
+            "segment": 1,
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 8.00369,
+            "sample_start": 60001,
+            "sample_end_exclusive": 80037,
+            "n_samples": 20036,
+            "split_sample": 76030,
+            "split_time_s": 7.603000000000001,
+            "guard_samples": 100,
+            "train_sample_range": [
+              60001,
+              75930
+            ],
+            "val_sample_range": [
+              76030,
+              80037
+            ],
+            "windows_train": 792,
+            "windows_val": 196
+          },
+          {
+            "segment": 2,
+            "t_start_s": 9.000010000000001,
+            "t_end_s": 11.00369,
+            "sample_start": 90001,
+            "sample_end_exclusive": 110037,
+            "n_samples": 20036,
+            "split_sample": 106030,
+            "split_time_s": 10.603000000000002,
+            "guard_samples": 100,
+            "train_sample_range": [
+              90001,
+              105930
+            ],
+            "val_sample_range": [
+              106030,
+              110037
+            ],
+            "windows_train": 792,
+            "windows_val": 196
+          },
+          {
+            "segment": 3,
+            "t_start_s": 16.00001,
+            "t_end_s": 18.0,
+            "sample_start": 160001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 19999,
+            "split_sample": 176000,
+            "split_time_s": 17.6,
+            "guard_samples": 100,
+            "train_sample_range": [
+              160001,
+              175900
+            ],
+            "val_sample_range": [
+              176000,
+              180000
+            ],
+            "windows_train": 790,
+            "windows_val": 196
+          }
+        ],
+        "4": [
+          {
+            "segment": 1,
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 7.142440000000001,
+            "sample_start": 60001,
+            "sample_end_exclusive": 71425,
+            "n_samples": 11424,
+            "split_sample": 69140,
+            "split_time_s": 6.914000000000001,
+            "guard_samples": 100,
+            "train_sample_range": [
+              60001,
+              69040
+            ],
+            "val_sample_range": [
+              69140,
+              71425
+            ],
+            "windows_train": 447,
+            "windows_val": 110
+          },
+          {
+            "segment": 2,
+            "t_start_s": 8.000010000000001,
+            "t_end_s": 9.231060000000001,
+            "sample_start": 80001,
+            "sample_end_exclusive": 92311,
+            "n_samples": 12310,
+            "split_sample": 89849,
+            "split_time_s": 8.984900000000001,
+            "guard_samples": 100,
+            "train_sample_range": [
+              80001,
+              89749
+            ],
+            "val_sample_range": [
+              89849,
+              92311
+            ],
+            "windows_train": 483,
+            "windows_val": 119
+          },
+          {
+            "segment": 3,
+            "t_start_s": 11.000010000000001,
+            "t_end_s": 18.0,
+            "sample_start": 110001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 69999,
+            "split_sample": 166000,
+            "split_time_s": 16.6,
+            "guard_samples": 100,
+            "train_sample_range": [
+              110001,
+              165900
+            ],
+            "val_sample_range": [
+              166000,
+              180000
+            ],
+            "windows_train": 2790,
+            "windows_val": 696
+          }
+        ]
+      }
+    }
+  },
+  "experiments": {
+    "C1": {
+      "label": "100 kHz, W=100 (1 ms), S=20 (0.2 ms), random stratified 80/20",
+      "config": {
+        "window": 100,
+        "step": 20,
+        "window_samples": 100,
+        "step_samples": 20,
+        "epochs": 10,
+        "batch_size": 128,
+        "noise_sigma": 0.05,
+        "seed": 42,
+        "num_classes": 5,
+        "input_features": [
+          "Va",
+          "Vb",
+          "Vc",
+          "Ia",
+          "Ib",
+          "Ic",
+          "Id",
+          "Iq",
+          "P",
+          "Q",
+          "THD"
+        ],
+        "label": "100 kHz, W=100 (1 ms), S=20 (0.2 ms), random stratified 80/20",
+        "sampling_rate_hz": 100000,
+        "decimation": 1,
+        "window_ms": 1.0,
+        "step_ms": 0.2,
+        "split": "random stratified 80/20 over windows",
+        "leak_free": false
+      },
+      "window_counts": {
+        "total": 196918,
+        "train": 157534,
+        "val": 39384,
+        "train_per_class": {
+          "0": 47996,
+          "1": 23991,
+          "2": 24046,
+          "3": 24018,
+          "4": 37483
+        },
+        "val_per_class": {
+          "0": 11999,
+          "1": 5998,
+          "2": 6011,
+          "3": 6005,
+          "4": 9371
+        },
+        "all_per_class": {
+          "0": 59995,
+          "1": 29989,
+          "2": 30057,
+          "3": 30023,
+          "4": 46854
+        }
+      },
+      "segments": {
+        "0": [
+          {
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 18.0,
+            "sample_start": 600001,
+            "sample_end_exclusive": 1800000,
+            "n_samples": 1199999,
+            "windows": 59995
+          }
+        ],
+        "1": [
+          {
+            "t_start_s": 6.00006,
+            "t_end_s": 8.00036,
+            "sample_start": 600006,
+            "sample_end_exclusive": 800036,
+            "n_samples": 200030,
+            "windows": 9997
+          },
+          {
+            "t_start_s": 9.000060000000001,
+            "t_end_s": 11.00036,
+            "sample_start": 900006,
+            "sample_end_exclusive": 1100036,
+            "n_samples": 200030,
+            "windows": 9997
+          },
+          {
+            "t_start_s": 16.00006,
+            "t_end_s": 18.0,
+            "sample_start": 1600006,
+            "sample_end_exclusive": 1800000,
+            "n_samples": 199994,
+            "windows": 9995
+          }
+        ],
+        "2": [
+          {
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 8.00703,
+            "sample_start": 600001,
+            "sample_end_exclusive": 800703,
+            "n_samples": 200702,
+            "windows": 10031
+          },
+          {
+            "t_start_s": 9.000010000000001,
+            "t_end_s": 11.00703,
+            "sample_start": 900001,
+            "sample_end_exclusive": 1100703,
+            "n_samples": 200702,
+            "windows": 10031
+          },
+          {
+            "t_start_s": 16.00001,
+            "t_end_s": 18.0,
+            "sample_start": 1600001,
+            "sample_end_exclusive": 1800000,
+            "n_samples": 199999,
+            "windows": 9995
+          }
+        ],
+        "3": [
+          {
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 8.00369,
+            "sample_start": 600001,
+            "sample_end_exclusive": 800369,
+            "n_samples": 200368,
+            "windows": 10014
+          },
+          {
+            "t_start_s": 9.000010000000001,
+            "t_end_s": 11.00369,
+            "sample_start": 900001,
+            "sample_end_exclusive": 1100369,
+            "n_samples": 200368,
+            "windows": 10014
+          },
+          {
+            "t_start_s": 16.00001,
+            "t_end_s": 18.0,
+            "sample_start": 1600001,
+            "sample_end_exclusive": 1800000,
+            "n_samples": 199999,
+            "windows": 9995
+          }
+        ],
+        "4": [
+          {
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 7.142440000000001,
+            "sample_start": 600001,
+            "sample_end_exclusive": 714244,
+            "n_samples": 114243,
+            "windows": 5708
+          },
+          {
+            "t_start_s": 8.000010000000001,
+            "t_end_s": 9.231060000000001,
+            "sample_start": 800001,
+            "sample_end_exclusive": 923106,
+            "n_samples": 123105,
+            "windows": 6151
+          },
+          {
+            "t_start_s": 11.000010000000001,
+            "t_end_s": 18.0,
+            "sample_start": 1100001,
+            "sample_end_exclusive": 1800000,
+            "n_samples": 699999,
+            "windows": 34995
+          }
+        ]
+      },
+      "normalization": {
+        "fit_on": "train windows only",
+        "mean": {
+          "Va": -0.06393987931036256,
+          "Vb": 0.20205265596360095,
+          "Vc": -0.13345799921432164,
+          "Ia": -0.062346690062616825,
+          "Ib": 0.09298736638668635,
+          "Ic": -0.030640674299383313,
+          "Id": 62.29778526656232,
+          "Iq": 0.07308344436348707,
+          "P": 27.345348600197,
+          "Q": 0.47672203437030536,
+          "THD": 4.9980511119975395
+        },
+        "std": {
+          "Va": 208.17205437264633,
+          "Vb": 208.3862779814439,
+          "Vc": 208.52505744582774,
+          "Ia": 51.68823219854633,
+          "Ib": 51.74096245815113,
+          "Ic": 51.80078599167359,
+          "Id": 38.32407911261776,
+          "Iq": 2.236634453698482,
+          "P": 16.77692512903067,
+          "Q": 1.0611685621082902,
+          "THD": 4.831903839008561
+        }
+      },
+      "noise": {
+        "distribution": "Gaussian",
+        "sigma": 0.05,
+        "applied_to": "train windows only, after z-scoring"
+      },
+      "training": {
+        "loss": "CrossEntropyLoss()",
+        "optimizer": "Adam(lr=1e-3)",
+        "scheduler": "StepLR(step_size=5, gamma=0.5)",
+        "gradient_clipping": "clip_grad_norm_(max_norm=1.0)",
+        "batch_size": 128,
+        "drop_last": true,
+        "epochs": 10
+      },
+      "architecture": {
+        "layers": "Conv1d(11,16,k=5,p=2) -> ReLU -> LSTM(16,64) -> last timestep -> Linear(64,5)",
+        "dropout": 0.0,
+        "parameters": 22213
+      },
+      "metrics": {
+        "accuracy": 0.996089782652854,
+        "macro_precision": 0.9957602989432079,
+        "macro_recall": 0.9961379992003018,
+        "macro_f1": 0.9959467034462668,
+        "weighted_f1": 0.9960904043644788,
+        "val_loss": 0.013143311851536285,
+        "per_class_f1": {
+          "0": 0.9967513536026655,
+          "1": 0.9977498124843737,
+          "2": 0.9943559096945551,
+          "3": 0.9946746546846397,
+          "4": 0.9962017867650992
+        },
+        "per_class_precision": {
+          "0": 0.9962534343518441,
+          "1": 0.9975004165972338,
+          "2": 0.9922146761636574,
+          "3": 0.9940129718942292,
+          "4": 0.9988199957090753
+        },
+        "per_class_recall": {
+          "0": 0.9972497708142345,
+          "1": 0.9979993331110371,
+          "2": 0.9965064049243054,
+          "3": 0.9953372189841798,
+          "4": 0.9935972681677516
+        },
+        "per_class_support": {
+          "0": 11999,
+          "1": 5998,
+          "2": 6011,
+          "3": 6005,
+          "4": 9371
+        },
+        "confusion_matrix": {
+          "row_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "column_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "orientation": "rows=true label, columns=predicted label",
+          "matrix": [
+            [
+              11966,
+              4,
+              13,
+              16,
+              0
+            ],
+            [
+              7,
+              5986,
+              1,
+              4,
+              0
+            ],
+            [
+              13,
+              1,
+              5990,
+              0,
+              7
+            ],
+            [
+              22,
+              1,
+              1,
+              5977,
+              4
+            ],
+            [
+              3,
+              9,
+              32,
+              16,
+              9311
+            ]
+          ]
+        },
+        "n_val_samples": 39384,
+        "trainable_parameters": 22213,
+        "training_time_seconds": 254.4125944999978,
+        "epochs": 10,
+        "batches_per_epoch": 1230,
+        "iterations": 12300
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "lr": 0.001,
+          "train_loss": 0.7273592708556633,
+          "train_acc": 0.7097243394308943,
+          "val_loss": 0.4507970077076652,
+          "val_acc": 0.8539000609384522,
+          "epoch_seconds": 18.55467309989035
+        },
+        {
+          "epoch": 2,
+          "lr": 0.001,
+          "train_loss": 0.2874765964300652,
+          "train_acc": 0.908473069105691,
+          "val_loss": 0.17903561117976946,
+          "val_acc": 0.9416514320536259,
+          "epoch_seconds": 18.530958299990743
+        },
+        {
+          "epoch": 3,
+          "lr": 0.001,
+          "train_loss": 0.13438189023484787,
+          "train_acc": 0.9580348069105691,
+          "val_loss": 0.09542289993281339,
+          "val_acc": 0.9689467804184441,
+          "epoch_seconds": 18.5752908999566
+        },
+        {
+          "epoch": 4,
+          "lr": 0.001,
+          "train_loss": 0.08098919128363088,
+          "train_acc": 0.9752985264227643,
+          "val_loss": 0.06610633790070766,
+          "val_acc": 0.9792047531992687,
+          "epoch_seconds": 24.29512729984708
+        },
+        {
+          "epoch": 5,
+          "lr": 0.001,
+          "train_loss": 0.057316693985774145,
+          "train_acc": 0.9828442581300812,
+          "val_loss": 0.04346283404457359,
+          "val_acc": 0.987101360958765,
+          "epoch_seconds": 38.11634170007892
+        },
+        {
+          "epoch": 6,
+          "lr": 0.0005,
+          "train_loss": 0.029794631935599284,
+          "train_acc": 0.991577743902439,
+          "val_loss": 0.02294161190282044,
+          "val_acc": 0.9940077188706073,
+          "epoch_seconds": 54.06556460005231
+        },
+        {
+          "epoch": 7,
+          "lr": 0.0005,
+          "train_loss": 0.02604137837453329,
+          "train_acc": 0.992651168699187,
+          "val_loss": 0.01754269749342354,
+          "val_acc": 0.9950233597399959,
+          "epoch_seconds": 27.91334640001878
+        },
+        {
+          "epoch": 8,
+          "lr": 0.0005,
+          "train_loss": 0.02205631603265363,
+          "train_acc": 0.9935403963414634,
+          "val_loss": 0.031551381570054174,
+          "val_acc": 0.9905799309364208,
+          "epoch_seconds": 15.711762000108138
+        },
+        {
+          "epoch": 9,
+          "lr": 0.0005,
+          "train_loss": 0.018954164242207232,
+          "train_acc": 0.99453125,
+          "val_loss": 0.01888001371585945,
+          "val_acc": 0.9944647572618323,
+          "epoch_seconds": 19.250396399991587
+        },
+        {
+          "epoch": 10,
+          "lr": 0.0005,
+          "train_loss": 0.017555961993899635,
+          "train_acc": 0.9949504573170732,
+          "val_loss": 0.013143311851536285,
+          "val_acc": 0.996089782652854,
+          "epoch_seconds": 19.396783399861306
+        }
+      ],
+      "model_path": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\models\\track_c\\C1.pt",
+      "arrays": {
+        "train": {
+          "path": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\data\\processed\\track_c\\windows\\C1_X_train.npy",
+          "shape": [
+            157534,
+            100,
+            11
+          ],
+          "bytes": 693149728
+        },
+        "val": {
+          "path": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\data\\processed\\track_c\\windows\\C1_X_val.npy",
+          "shape": [
+            39384,
+            100,
+            11
+          ],
+          "bytes": 173289728
+        },
+        "y_train": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\data\\processed\\track_c\\windows\\C1_y_train.npy",
+        "y_val": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\data\\processed\\track_c\\windows\\C1_y_val.npy"
+      }
+    },
+    "C2a": {
+      "label": "10 kHz (decimate 10x), W=100 (10 ms), S=20 (2 ms), random stratified 80/20",
+      "config": {
+        "window": 100,
+        "step": 20,
+        "window_samples": 100,
+        "step_samples": 20,
+        "epochs": 10,
+        "batch_size": 128,
+        "noise_sigma": 0.05,
+        "seed": 42,
+        "num_classes": 5,
+        "input_features": [
+          "Va",
+          "Vb",
+          "Vc",
+          "Ia",
+          "Ib",
+          "Ic",
+          "Id",
+          "Iq",
+          "P",
+          "Q",
+          "THD"
+        ],
+        "label": "10 kHz (decimate 10x), W=100 (10 ms), S=20 (2 ms), random stratified 80/20",
+        "sampling_rate_hz": 10000,
+        "decimation": 10,
+        "window_ms": 10.0,
+        "step_ms": 2.0,
+        "split": "random stratified 80/20 over windows",
+        "leak_free": false
+      },
+      "window_counts": {
+        "total": 19637,
+        "train": 15709,
+        "val": 3928,
+        "train_per_class": {
+          "0": 4796,
+          "1": 2390,
+          "2": 2394,
+          "3": 2391,
+          "4": 3738
+        },
+        "val_per_class": {
+          "0": 1199,
+          "1": 597,
+          "2": 599,
+          "3": 598,
+          "4": 935
+        },
+        "all_per_class": {
+          "0": 5995,
+          "1": 2987,
+          "2": 2993,
+          "3": 2989,
+          "4": 4673
+        }
+      },
+      "segments": {
+        "0": [
+          {
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 18.0,
+            "sample_start": 60001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 119999,
+            "windows": 5995
+          }
+        ],
+        "1": [
+          {
+            "t_start_s": 6.00006,
+            "t_end_s": 8.00036,
+            "sample_start": 60001,
+            "sample_end_exclusive": 80004,
+            "n_samples": 20003,
+            "windows": 996
+          },
+          {
+            "t_start_s": 9.000060000000001,
+            "t_end_s": 11.00036,
+            "sample_start": 90001,
+            "sample_end_exclusive": 110004,
+            "n_samples": 20003,
+            "windows": 996
+          },
+          {
+            "t_start_s": 16.00006,
+            "t_end_s": 18.0,
+            "sample_start": 160001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 19999,
+            "windows": 995
+          }
+        ],
+        "2": [
+          {
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 8.00703,
+            "sample_start": 60001,
+            "sample_end_exclusive": 80071,
+            "n_samples": 20070,
+            "windows": 999
+          },
+          {
+            "t_start_s": 9.000010000000001,
+            "t_end_s": 11.00703,
+            "sample_start": 90001,
+            "sample_end_exclusive": 110071,
+            "n_samples": 20070,
+            "windows": 999
+          },
+          {
+            "t_start_s": 16.00001,
+            "t_end_s": 18.0,
+            "sample_start": 160001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 19999,
+            "windows": 995
+          }
+        ],
+        "3": [
+          {
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 8.00369,
+            "sample_start": 60001,
+            "sample_end_exclusive": 80037,
+            "n_samples": 20036,
+            "windows": 997
+          },
+          {
+            "t_start_s": 9.000010000000001,
+            "t_end_s": 11.00369,
+            "sample_start": 90001,
+            "sample_end_exclusive": 110037,
+            "n_samples": 20036,
+            "windows": 997
+          },
+          {
+            "t_start_s": 16.00001,
+            "t_end_s": 18.0,
+            "sample_start": 160001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 19999,
+            "windows": 995
+          }
+        ],
+        "4": [
+          {
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 7.142440000000001,
+            "sample_start": 60001,
+            "sample_end_exclusive": 71425,
+            "n_samples": 11424,
+            "windows": 567
+          },
+          {
+            "t_start_s": 8.000010000000001,
+            "t_end_s": 9.231060000000001,
+            "sample_start": 80001,
+            "sample_end_exclusive": 92311,
+            "n_samples": 12310,
+            "windows": 611
+          },
+          {
+            "t_start_s": 11.000010000000001,
+            "t_end_s": 18.0,
+            "sample_start": 110001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 69999,
+            "windows": 3495
+          }
+        ]
+      },
+      "normalization": {
+        "fit_on": "train windows only",
+        "mean": {
+          "Va": 0.9541320766728744,
+          "Vb": -0.4483175866480271,
+          "Vc": -0.4804186283726689,
+          "Ia": 0.1861879270506103,
+          "Ib": -0.050603050379135116,
+          "Ic": -0.13558487611694792,
+          "Id": 61.80133866067753,
+          "Iq": -0.02222236547353722,
+          "P": 27.171377890452177,
+          "Q": 0.515142496712911,
+          "THD": 5.027680864479656
+        },
+        "std": {
+          "Va": 208.5347422023338,
+          "Vb": 208.5204743389883,
+          "Vc": 208.46751197366,
+          "Ia": 51.508463677855595,
+          "Ib": 51.53079527674221,
+          "Ic": 51.51837644823785,
+          "Id": 38.52134617690797,
+          "Iq": 2.2793735246427667,
+          "P": 16.845616742358825,
+          "Q": 1.0768466980891918,
+          "THD": 4.852107550857028
+        }
+      },
+      "noise": {
+        "distribution": "Gaussian",
+        "sigma": 0.05,
+        "applied_to": "train windows only, after z-scoring"
+      },
+      "training": {
+        "loss": "CrossEntropyLoss()",
+        "optimizer": "Adam(lr=1e-3)",
+        "scheduler": "StepLR(step_size=5, gamma=0.5)",
+        "gradient_clipping": "clip_grad_norm_(max_norm=1.0)",
+        "batch_size": 128,
+        "drop_last": true,
+        "epochs": 10
+      },
+      "architecture": {
+        "layers": "Conv1d(11,16,k=5,p=2) -> ReLU -> LSTM(16,64) -> last timestep -> Linear(64,5)",
+        "dropout": 0.0,
+        "parameters": 22213
+      },
+      "metrics": {
+        "accuracy": 0.9941446028513238,
+        "macro_precision": 0.9937593977545507,
+        "macro_recall": 0.9945716842204911,
+        "macro_f1": 0.9941463927712126,
+        "weighted_f1": 0.9941378544966815,
+        "val_loss": 0.029390078339566403,
+        "per_class_f1": {
+          "0": 0.9962546816479401,
+          "1": 0.9974853310980721,
+          "2": 0.9925187032418953,
+          "3": 0.9941715237302248,
+          "4": 0.990301724137931
+        },
+        "per_class_precision": {
+          "0": 0.9941860465116279,
+          "1": 0.9983221476510067,
+          "2": 0.9884105960264901,
+          "3": 0.9900497512437811,
+          "4": 0.997828447339848
+        },
+        "per_class_recall": {
+          "0": 0.9983319432860718,
+          "1": 0.9966499162479062,
+          "2": 0.996661101836394,
+          "3": 0.9983277591973244,
+          "4": 0.9828877005347594
+        },
+        "per_class_support": {
+          "0": 1199,
+          "1": 597,
+          "2": 599,
+          "3": 598,
+          "4": 935
+        },
+        "confusion_matrix": {
+          "row_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "column_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "orientation": "rows=true label, columns=predicted label",
+          "matrix": [
+            [
+              1197,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              595,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              597,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              1,
+              597,
+              0
+            ],
+            [
+              7,
+              0,
+              6,
+              3,
+              919
+            ]
+          ]
+        },
+        "n_val_samples": 3928,
+        "trainable_parameters": 22213,
+        "training_time_seconds": 61.62475259997882,
+        "epochs": 10,
+        "batches_per_epoch": 122,
+        "iterations": 1220
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "lr": 0.001,
+          "train_loss": 1.23439777923412,
+          "train_acc": 0.4766265368852459,
+          "val_loss": 0.9265393944961718,
+          "val_acc": 0.5835030549898167,
+          "epoch_seconds": 6.621265400201082
+        },
+        {
+          "epoch": 2,
+          "lr": 0.001,
+          "train_loss": 0.6397609918332491,
+          "train_acc": 0.6696977459016393,
+          "val_loss": 0.5482032215886592,
+          "val_acc": 0.7006109979633401,
+          "epoch_seconds": 2.9485176999587566
+        },
+        {
+          "epoch": 3,
+          "lr": 0.001,
+          "train_loss": 0.4957470622707586,
+          "train_acc": 0.7617827868852459,
+          "val_loss": 0.40655475217553116,
+          "val_acc": 0.8192464358452138,
+          "epoch_seconds": 2.793339200085029
+        },
+        {
+          "epoch": 4,
+          "lr": 0.001,
+          "train_loss": 0.3067989022028251,
+          "train_acc": 0.8503457991803278,
+          "val_loss": 0.26861614638336323,
+          "val_acc": 0.8836558044806517,
+          "epoch_seconds": 2.4734642000403255
+        },
+        {
+          "epoch": 5,
+          "lr": 0.001,
+          "train_loss": 0.2859126102240359,
+          "train_acc": 0.9058657786885246,
+          "val_loss": 0.15876105977051613,
+          "val_acc": 0.9666496945010183,
+          "epoch_seconds": 2.093194199958816
+        },
+        {
+          "epoch": 6,
+          "lr": 0.0005,
+          "train_loss": 0.10878736803644017,
+          "train_acc": 0.9788037909836066,
+          "val_loss": 0.07013687477760062,
+          "val_acc": 0.984725050916497,
+          "epoch_seconds": 7.4981246998067945
+        },
+        {
+          "epoch": 7,
+          "lr": 0.0005,
+          "train_loss": 0.0757952529601142,
+          "train_acc": 0.984375,
+          "val_loss": 0.04720857848703497,
+          "val_acc": 0.9905804480651731,
+          "epoch_seconds": 9.99564790003933
+        },
+        {
+          "epoch": 8,
+          "lr": 0.0005,
+          "train_loss": 0.053798083391529125,
+          "train_acc": 0.9894339139344263,
+          "val_loss": 0.037325898105707286,
+          "val_acc": 0.9928716904276986,
+          "epoch_seconds": 9.72069159988314
+        },
+        {
+          "epoch": 9,
+          "lr": 0.0005,
+          "train_loss": 0.0405731002235266,
+          "train_acc": 0.991547131147541,
+          "val_loss": 0.0356252460594454,
+          "val_acc": 0.9926171079429735,
+          "epoch_seconds": 9.606294699944556
+        },
+        {
+          "epoch": 10,
+          "lr": 0.0005,
+          "train_loss": 0.040337702476984406,
+          "train_acc": 0.9914190573770492,
+          "val_loss": 0.029390078339566403,
+          "val_acc": 0.9941446028513238,
+          "epoch_seconds": 7.87213179981336
+        }
+      ],
+      "model_path": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\models\\track_c\\C2a.pt",
+      "arrays": {
+        "train": {
+          "path": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\data\\processed\\track_c\\windows\\C2a_X_train.npy",
+          "shape": [
+            15709,
+            100,
+            11
+          ],
+          "bytes": 69119728
+        },
+        "val": {
+          "path": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\data\\processed\\track_c\\windows\\C2a_X_val.npy",
+          "shape": [
+            3928,
+            100,
+            11
+          ],
+          "bytes": 17283328
+        },
+        "y_train": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\data\\processed\\track_c\\windows\\C2a_y_train.npy",
+        "y_val": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\data\\processed\\track_c\\windows\\C2a_y_val.npy"
+      }
+    },
+    "C2b": {
+      "label": "10 kHz (decimate 10x), W=100 (10 ms), S=20 (2 ms), per-interval chronological 80/20 with 100-sample guard",
+      "config": {
+        "window": 100,
+        "step": 20,
+        "window_samples": 100,
+        "step_samples": 20,
+        "epochs": 10,
+        "batch_size": 128,
+        "noise_sigma": 0.05,
+        "seed": 42,
+        "num_classes": 5,
+        "input_features": [
+          "Va",
+          "Vb",
+          "Vc",
+          "Ia",
+          "Ib",
+          "Ic",
+          "Id",
+          "Iq",
+          "P",
+          "Q",
+          "THD"
+        ],
+        "label": "10 kHz (decimate 10x), W=100 (10 ms), S=20 (2 ms), per-interval chronological 80/20 with 100-sample guard",
+        "sampling_rate_hz": 10000,
+        "decimation": 10,
+        "window_ms": 10.0,
+        "step_ms": 2.0,
+        "split": "per contiguous interval: first 80% train, last 20% val, 100-sample guard",
+        "leak_free": true,
+        "guard_samples": 100
+      },
+      "window_counts": {
+        "total": 19517,
+        "train": 15632,
+        "val": 3885,
+        "train_per_class": {
+          "0": 4790,
+          "1": 2372,
+          "2": 2376,
+          "3": 2374,
+          "4": 3720
+        },
+        "val_per_class": {
+          "0": 1196,
+          "1": 588,
+          "2": 588,
+          "3": 588,
+          "4": 925
+        },
+        "all_per_class": {
+          "0": 5986,
+          "1": 2960,
+          "2": 2964,
+          "3": 2962,
+          "4": 4645
+        }
+      },
+      "segments": {
+        "0": [
+          {
+            "segment": 1,
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 18.0,
+            "sample_start": 60001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 119999,
+            "split_sample": 156000,
+            "split_time_s": 15.600000000000001,
+            "guard_samples": 100,
+            "train_sample_range": [
+              60001,
+              155900
+            ],
+            "val_sample_range": [
+              156000,
+              180000
+            ],
+            "windows_train": 4790,
+            "windows_val": 1196
+          }
+        ],
+        "1": [
+          {
+            "segment": 1,
+            "t_start_s": 6.00006,
+            "t_end_s": 8.00036,
+            "sample_start": 60001,
+            "sample_end_exclusive": 80004,
+            "n_samples": 20003,
+            "split_sample": 76003,
+            "split_time_s": 7.600300000000001,
+            "guard_samples": 100,
+            "train_sample_range": [
+              60001,
+              75903
+            ],
+            "val_sample_range": [
+              76003,
+              80004
+            ],
+            "windows_train": 791,
+            "windows_val": 196
+          },
+          {
+            "segment": 2,
+            "t_start_s": 9.000060000000001,
+            "t_end_s": 11.00036,
+            "sample_start": 90001,
+            "sample_end_exclusive": 110004,
+            "n_samples": 20003,
+            "split_sample": 106003,
+            "split_time_s": 10.6003,
+            "guard_samples": 100,
+            "train_sample_range": [
+              90001,
+              105903
+            ],
+            "val_sample_range": [
+              106003,
+              110004
+            ],
+            "windows_train": 791,
+            "windows_val": 196
+          },
+          {
+            "segment": 3,
+            "t_start_s": 16.00006,
+            "t_end_s": 18.0,
+            "sample_start": 160001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 19999,
+            "split_sample": 176000,
+            "split_time_s": 17.6,
+            "guard_samples": 100,
+            "train_sample_range": [
+              160001,
+              175900
+            ],
+            "val_sample_range": [
+              176000,
+              180000
+            ],
+            "windows_train": 790,
+            "windows_val": 196
+          }
+        ],
+        "2": [
+          {
+            "segment": 1,
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 8.00703,
+            "sample_start": 60001,
+            "sample_end_exclusive": 80071,
+            "n_samples": 20070,
+            "split_sample": 76057,
+            "split_time_s": 7.605700000000001,
+            "guard_samples": 100,
+            "train_sample_range": [
+              60001,
+              75957
+            ],
+            "val_sample_range": [
+              76057,
+              80071
+            ],
+            "windows_train": 793,
+            "windows_val": 196
+          },
+          {
+            "segment": 2,
+            "t_start_s": 9.000010000000001,
+            "t_end_s": 11.00703,
+            "sample_start": 90001,
+            "sample_end_exclusive": 110071,
+            "n_samples": 20070,
+            "split_sample": 106057,
+            "split_time_s": 10.6057,
+            "guard_samples": 100,
+            "train_sample_range": [
+              90001,
+              105957
+            ],
+            "val_sample_range": [
+              106057,
+              110071
+            ],
+            "windows_train": 793,
+            "windows_val": 196
+          },
+          {
+            "segment": 3,
+            "t_start_s": 16.00001,
+            "t_end_s": 18.0,
+            "sample_start": 160001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 19999,
+            "split_sample": 176000,
+            "split_time_s": 17.6,
+            "guard_samples": 100,
+            "train_sample_range": [
+              160001,
+              175900
+            ],
+            "val_sample_range": [
+              176000,
+              180000
+            ],
+            "windows_train": 790,
+            "windows_val": 196
+          }
+        ],
+        "3": [
+          {
+            "segment": 1,
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 8.00369,
+            "sample_start": 60001,
+            "sample_end_exclusive": 80037,
+            "n_samples": 20036,
+            "split_sample": 76030,
+            "split_time_s": 7.603000000000001,
+            "guard_samples": 100,
+            "train_sample_range": [
+              60001,
+              75930
+            ],
+            "val_sample_range": [
+              76030,
+              80037
+            ],
+            "windows_train": 792,
+            "windows_val": 196
+          },
+          {
+            "segment": 2,
+            "t_start_s": 9.000010000000001,
+            "t_end_s": 11.00369,
+            "sample_start": 90001,
+            "sample_end_exclusive": 110037,
+            "n_samples": 20036,
+            "split_sample": 106030,
+            "split_time_s": 10.603000000000002,
+            "guard_samples": 100,
+            "train_sample_range": [
+              90001,
+              105930
+            ],
+            "val_sample_range": [
+              106030,
+              110037
+            ],
+            "windows_train": 792,
+            "windows_val": 196
+          },
+          {
+            "segment": 3,
+            "t_start_s": 16.00001,
+            "t_end_s": 18.0,
+            "sample_start": 160001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 19999,
+            "split_sample": 176000,
+            "split_time_s": 17.6,
+            "guard_samples": 100,
+            "train_sample_range": [
+              160001,
+              175900
+            ],
+            "val_sample_range": [
+              176000,
+              180000
+            ],
+            "windows_train": 790,
+            "windows_val": 196
+          }
+        ],
+        "4": [
+          {
+            "segment": 1,
+            "t_start_s": 6.0000100000000005,
+            "t_end_s": 7.142440000000001,
+            "sample_start": 60001,
+            "sample_end_exclusive": 71425,
+            "n_samples": 11424,
+            "split_sample": 69140,
+            "split_time_s": 6.914000000000001,
+            "guard_samples": 100,
+            "train_sample_range": [
+              60001,
+              69040
+            ],
+            "val_sample_range": [
+              69140,
+              71425
+            ],
+            "windows_train": 447,
+            "windows_val": 110
+          },
+          {
+            "segment": 2,
+            "t_start_s": 8.000010000000001,
+            "t_end_s": 9.231060000000001,
+            "sample_start": 80001,
+            "sample_end_exclusive": 92311,
+            "n_samples": 12310,
+            "split_sample": 89849,
+            "split_time_s": 8.984900000000001,
+            "guard_samples": 100,
+            "train_sample_range": [
+              80001,
+              89749
+            ],
+            "val_sample_range": [
+              89849,
+              92311
+            ],
+            "windows_train": 483,
+            "windows_val": 119
+          },
+          {
+            "segment": 3,
+            "t_start_s": 11.000010000000001,
+            "t_end_s": 18.0,
+            "sample_start": 110001,
+            "sample_end_exclusive": 180000,
+            "n_samples": 69999,
+            "split_sample": 166000,
+            "split_time_s": 16.6,
+            "guard_samples": 100,
+            "train_sample_range": [
+              110001,
+              165900
+            ],
+            "val_sample_range": [
+              166000,
+              180000
+            ],
+            "windows_train": 2790,
+            "windows_val": 696
+          }
+        ]
+      },
+      "normalization": {
+        "fit_on": "train windows only",
+        "mean": {
+          "Va": 0.17637948779796775,
+          "Vb": -0.028429473824484488,
+          "Vc": -0.15140172186789,
+          "Ia": 0.005416901486598657,
+          "Ib": 0.0073193933358021695,
+          "Ic": -0.012736292780527533,
+          "Id": 60.63013969618463,
+          "Iq": -0.028452579790652605,
+          "P": 26.284864874387136,
+          "Q": 0.5016399909085147,
+          "THD": 5.032222634430025
+        },
+        "std": {
+          "Va": 206.13992065438154,
+          "Vb": 206.12141365464458,
+          "Vc": 206.0916896471027,
+          "Ia": 50.66599784212995,
+          "Ib": 50.68334582484128,
+          "Ic": 50.67343964592123,
+          "Id": 38.141377001160556,
+          "Iq": 2.232140834308203,
+          "P": 16.31617073659892,
+          "Q": 1.016313561087437,
+          "THD": 4.725297453683479
+        }
+      },
+      "noise": {
+        "distribution": "Gaussian",
+        "sigma": 0.05,
+        "applied_to": "train windows only, after z-scoring"
+      },
+      "training": {
+        "loss": "CrossEntropyLoss()",
+        "optimizer": "Adam(lr=1e-3)",
+        "scheduler": "StepLR(step_size=5, gamma=0.5)",
+        "gradient_clipping": "clip_grad_norm_(max_norm=1.0)",
+        "batch_size": 128,
+        "drop_last": true,
+        "epochs": 10
+      },
+      "architecture": {
+        "layers": "Conv1d(11,16,k=5,p=2) -> ReLU -> LSTM(16,64) -> last timestep -> Linear(64,5)",
+        "dropout": 0.0,
+        "parameters": 22213
+      },
+      "metrics": {
+        "accuracy": 0.9644787644787645,
+        "macro_precision": 0.9593284343186153,
+        "macro_recall": 0.9654532083103511,
+        "macro_f1": 0.961391140655676,
+        "weighted_f1": 0.964206955705825,
+        "val_loss": 0.17382211446692566,
+        "per_class_f1": {
+          "0": 0.9896565990897808,
+          "1": 0.9766277128547579,
+          "2": 0.946078431372549,
+          "3": 0.951735817104149,
+          "4": 0.9428571428571428
+        },
+        "per_class_precision": {
+          "0": 0.9795249795249795,
+          "1": 0.9590163934426229,
+          "2": 0.910377358490566,
+          "3": 0.9477234401349073,
+          "4": 1.0
+        },
+        "per_class_recall": {
+          "0": 1.0,
+          "1": 0.9948979591836735,
+          "2": 0.9846938775510204,
+          "3": 0.95578231292517,
+          "4": 0.8918918918918919
+        },
+        "per_class_support": {
+          "0": 1196,
+          "1": 588,
+          "2": 588,
+          "3": 588,
+          "4": 925
+        },
+        "confusion_matrix": {
+          "row_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "column_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "orientation": "rows=true label, columns=predicted label",
+          "matrix": [
+            [
+              1196,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              585,
+              2,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              579,
+              7,
+              0
+            ],
+            [
+              0,
+              11,
+              15,
+              562,
+              0
+            ],
+            [
+              25,
+              12,
+              40,
+              23,
+              825
+            ]
+          ]
+        },
+        "n_val_samples": 3885,
+        "trainable_parameters": 22213,
+        "training_time_seconds": 15.965074799954891,
+        "epochs": 10,
+        "batches_per_epoch": 122,
+        "iterations": 1220
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "lr": 0.001,
+          "train_loss": 1.2140106500172225,
+          "train_acc": 0.4807889344262295,
+          "val_loss": 0.7561612582191384,
+          "val_acc": 0.6435006435006435,
+          "epoch_seconds": 2.31118439999409
+        },
+        {
+          "epoch": 2,
+          "lr": 0.001,
+          "train_loss": 0.598197205144851,
+          "train_acc": 0.6999231557377049,
+          "val_loss": 0.5851082253817618,
+          "val_acc": 0.7145431145431146,
+          "epoch_seconds": 1.546846800018102
+        },
+        {
+          "epoch": 3,
+          "lr": 0.001,
+          "train_loss": 0.4727393462032568,
+          "train_acc": 0.7961705942622951,
+          "val_loss": 0.4219350803286278,
+          "val_acc": 0.8525096525096525,
+          "epoch_seconds": 1.6299240998923779
+        },
+        {
+          "epoch": 4,
+          "lr": 0.001,
+          "train_loss": 0.20904187943603172,
+          "train_acc": 0.9548539959016393,
+          "val_loss": 0.27333358246749184,
+          "val_acc": 0.9423423423423424,
+          "epoch_seconds": 1.5280128000304103
+        },
+        {
+          "epoch": 5,
+          "lr": 0.001,
+          "train_loss": 0.11919573260868183,
+          "train_acc": 0.9724001024590164,
+          "val_loss": 0.14811427600039326,
+          "val_acc": 0.9696267696267696,
+          "epoch_seconds": 1.4441120999399573
+        },
+        {
+          "epoch": 6,
+          "lr": 0.0005,
+          "train_loss": 0.05908723449578784,
+          "train_acc": 0.9892418032786885,
+          "val_loss": 0.12004479374598707,
+          "val_acc": 0.975032175032175,
+          "epoch_seconds": 1.3481751999352127
+        },
+        {
+          "epoch": 7,
+          "lr": 0.0005,
+          "train_loss": 0.0394036509516481,
+          "train_acc": 0.9925717213114754,
+          "val_loss": 0.16839531261163454,
+          "val_acc": 0.9657657657657658,
+          "epoch_seconds": 1.3140245000831783
+        },
+        {
+          "epoch": 8,
+          "lr": 0.0005,
+          "train_loss": 0.06830567701673898,
+          "train_acc": 0.9860399590163934,
+          "val_loss": 0.13843041576590134,
+          "val_acc": 0.9673101673101673,
+          "epoch_seconds": 1.6131239999085665
+        },
+        {
+          "epoch": 9,
+          "lr": 0.0005,
+          "train_loss": 0.060884483578446946,
+          "train_acc": 0.9851434426229508,
+          "val_loss": 0.19376009460754376,
+          "val_acc": 0.962934362934363,
+          "epoch_seconds": 1.7490763999521732
+        },
+        {
+          "epoch": 10,
+          "lr": 0.0005,
+          "train_loss": 0.03733440369108051,
+          "train_acc": 0.9932761270491803,
+          "val_loss": 0.17382211446692566,
+          "val_acc": 0.9644787644787645,
+          "epoch_seconds": 1.4789484001230448
+        }
+      ],
+      "model_path": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\models\\track_c\\C2b.pt",
+      "arrays": {
+        "train": {
+          "path": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\data\\processed\\track_c\\windows\\C2b_X_train.npy",
+          "shape": [
+            15632,
+            100,
+            11
+          ],
+          "bytes": 68780928
+        },
+        "val": {
+          "path": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\data\\processed\\track_c\\windows\\C2b_X_val.npy",
+          "shape": [
+            3885,
+            100,
+            11
+          ],
+          "bytes": 17094128
+        },
+        "y_train": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\data\\processed\\track_c\\windows\\C2b_y_train.npy",
+        "y_val": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\data\\processed\\track_c\\windows\\C2b_y_val.npy"
+      }
+    }
+  },
+  "leakage_audit": {
+    "definition": "a validation window overlaps a training window when their start indices differ by less than W=100 samples",
+    "C1_random_overlap": {
+      "0": {
+        "val_windows": 11999,
+        "overlapping_train_windows": 11999,
+        "overlap_pct": 100.0
+      },
+      "1": {
+        "val_windows": 5998,
+        "overlapping_train_windows": 5998,
+        "overlap_pct": 100.0
+      },
+      "2": {
+        "val_windows": 6011,
+        "overlapping_train_windows": 6011,
+        "overlap_pct": 100.0
+      },
+      "3": {
+        "val_windows": 6005,
+        "overlapping_train_windows": 6005,
+        "overlap_pct": 100.0
+      },
+      "4": {
+        "val_windows": 9371,
+        "overlapping_train_windows": 9371,
+        "overlap_pct": 100.0
+      }
+    },
+    "C2a_random_overlap": {
+      "0": {
+        "val_windows": 1199,
+        "overlapping_train_windows": 1199,
+        "overlap_pct": 100.0
+      },
+      "1": {
+        "val_windows": 597,
+        "overlapping_train_windows": 597,
+        "overlap_pct": 100.0
+      },
+      "2": {
+        "val_windows": 599,
+        "overlapping_train_windows": 599,
+        "overlap_pct": 100.0
+      },
+      "3": {
+        "val_windows": 598,
+        "overlapping_train_windows": 598,
+        "overlap_pct": 100.0
+      },
+      "4": {
+        "val_windows": 935,
+        "overlapping_train_windows": 935,
+        "overlap_pct": 100.0
+      }
+    },
+    "C2b_min_guard_samples": 100,
+    "C2b_overlap": {
+      "0": {
+        "val_windows": 1196,
+        "overlapping_train_windows": 0,
+        "overlap_pct": 0.0
+      },
+      "1": {
+        "val_windows": 588,
+        "overlapping_train_windows": 0,
+        "overlap_pct": 0.0
+      },
+      "2": {
+        "val_windows": 588,
+        "overlapping_train_windows": 0,
+        "overlap_pct": 0.0
+      },
+      "3": {
+        "val_windows": 588,
+        "overlapping_train_windows": 0,
+        "overlap_pct": 0.0
+      },
+      "4": {
+        "val_windows": 925,
+        "overlapping_train_windows": 0,
+        "overlap_pct": 0.0
+      }
+    }
+  },
+  "ac_frequency": {
+    "n_samples": 1800001,
+    "dt_s": 9.999999999621423e-06,
+    "frequency_resolution_hz": 0.055555524693478374,
+    "dominant_frequency_hz": 49.99997222413054,
+    "top_peaks": [
+      {
+        "frequency_hz": 49.99997222413054,
+        "magnitude": 279251429.4408381,
+        "relative_to_max": 1.0
+      },
+      {
+        "frequency_hz": 50.05552774882401,
+        "magnitude": 174249.63841012333,
+        "relative_to_max": 0.0006239883489908497
+      },
+      {
+        "frequency_hz": 49.944416699437056,
+        "magnitude": 173436.9834427232,
+        "relative_to_max": 0.000621078229715803
+      },
+      {
+        "frequency_hz": 49.88886117474358,
+        "magnitude": 80186.79966311005,
+        "relative_to_max": 0.0002871491108341787
+      },
+      {
+        "frequency_hz": 50.111083273517494,
+        "magnitude": 80115.20948057511,
+        "relative_to_max": 0.00028689274622871084
+      },
+      {
+        "frequency_hz": 9949.994472601977,
+        "magnitude": 75176.3230794523,
+        "relative_to_max": 0.0002692065828632726
+      },
+      {
+        "frequency_hz": 10049.994417050239,
+        "magnitude": 70388.36286899907,
+        "relative_to_max": 0.00025206088652775
+      },
+      {
+        "frequency_hz": 4899.997277964792,
+        "magnitude": 62525.58222701166,
+        "relative_to_max": 0.00022390425127710319
+      }
+    ],
+    "magnitude_at_50hz": 279251429.4408381,
+    "magnitude_at_60hz": 999.5219566784925,
+    "fundamental": "50 Hz"
+  },
+  "time_grid": {
+    "n_samples": 1800001,
+    "n_samples_expected_for_18s_at_1e-5": 1800001,
+    "time_first_s": 0.0,
+    "time_last_s": 18.0,
+    "duration_s": 18.0,
+    "dt_min_s": 9.999999997845066e-06,
+    "dt_median_s": 9.999999999621423e-06,
+    "dt_max_s": 1.0000000003174137e-05,
+    "max_abs_dt_error_s": 3.1741356911569804e-15,
+    "n_dt_exactly_1e-5": 2,
+    "n_dt_within_1e-12": 1800000,
+    "n_unique_dt_rounded_12dp": 1,
+    "sample_rate_hz_median": 100000.00000378577,
+    "dt_is_exact_1e-5": false,
+    "dt_is_exact_to_1e-12": true
+  },
+  "summary": {
+    "C1": {
+      "accuracy": 0.996089782652854,
+      "macro_f1": 0.9959467034462668,
+      "per_class_f1": {
+        "0": 0.9967513536026655,
+        "1": 0.9977498124843737,
+        "2": 0.9943559096945551,
+        "3": 0.9946746546846397,
+        "4": 0.9962017867650992
+      },
+      "train_windows": 157534,
+      "val_windows": 39384,
+      "training_time_seconds": 254.4125944999978,
+      "leak_free": false,
+      "split": "random stratified 80/20 over windows"
+    },
+    "C2a": {
+      "accuracy": 0.9941446028513238,
+      "macro_f1": 0.9941463927712126,
+      "per_class_f1": {
+        "0": 0.9962546816479401,
+        "1": 0.9974853310980721,
+        "2": 0.9925187032418953,
+        "3": 0.9941715237302248,
+        "4": 0.990301724137931
+      },
+      "train_windows": 15709,
+      "val_windows": 3928,
+      "training_time_seconds": 61.62475259997882,
+      "leak_free": false,
+      "split": "random stratified 80/20 over windows"
+    },
+    "C2b": {
+      "accuracy": 0.9644787644787645,
+      "macro_f1": 0.961391140655676,
+      "per_class_f1": {
+        "0": 0.9896565990897808,
+        "1": 0.9766277128547579,
+        "2": 0.946078431372549,
+        "3": 0.951735817104149,
+        "4": 0.9428571428571428
+      },
+      "train_windows": 15632,
+      "val_windows": 3885,
+      "training_time_seconds": 15.965074799954891,
+      "leak_free": true,
+      "split": "per contiguous interval: first 80% train, last 20% val, 100-sample guard"
+    }
+  }
+}

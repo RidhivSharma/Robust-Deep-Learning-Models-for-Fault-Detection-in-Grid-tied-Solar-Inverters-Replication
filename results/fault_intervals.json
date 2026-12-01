@@ -1,0 +1,324 @@
+{
+  "generated_utc": "2026-12-01T12:56:44.146918+00:00",
+  "mat_path": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\data\\raw\\combined_test_dataset found by me on zondo.mat",
+  "feature_names": [
+    "time",
+    "Va",
+    "Vb",
+    "Vc",
+    "Ia",
+    "Ib",
+    "Ic",
+    "Id",
+    "Iq",
+    "P",
+    "Q",
+    "THD",
+    "label"
+  ],
+  "class_names": {
+    "0": "Normal",
+    "1": "SLG A-G",
+    "2": "SLG B-G",
+    "3": "SLG C-G",
+    "4": "Three-phase A-B-C"
+  },
+  "detection": {
+    "bin_seconds": 0.01,
+    "bin_samples": 1000,
+    "n_bins": 1800,
+    "dv_threshold_v": 5.0,
+    "di_threshold_a": 5.0,
+    "rule": "contiguous bins with dv_bin_max > 5.0 V OR di_bin_max > 5.0 A",
+    "reference_class": 0,
+    "edge_refinement": "first/last violating sample inside the boundary bins"
+  },
+  "time_grid": {
+    "n_samples": 1800001,
+    "n_samples_expected_for_18s_at_1e-5": 1800001,
+    "time_first_s": 0.0,
+    "time_last_s": 18.0,
+    "duration_s": 18.0,
+    "dt_min_s": 9.999999997845066e-06,
+    "dt_median_s": 9.999999999621423e-06,
+    "dt_max_s": 1.0000000003174137e-05,
+    "max_abs_dt_error_s": 3.1741356911569804e-15,
+    "n_dt_exactly_1e-5": 2,
+    "n_dt_within_1e-12": 1800000,
+    "n_unique_dt_rounded_12dp": 1,
+    "sample_rate_hz_median": 100000.00000378577,
+    "dt_is_exact_1e-5": false,
+    "dt_is_exact_to_1e-12": true
+  },
+  "ac_frequency": {
+    "n_samples": 1800001,
+    "dt_s": 9.999999999621423e-06,
+    "frequency_resolution_hz": 0.055555524693478374,
+    "dominant_frequency_hz": 49.99997222413054,
+    "top_peaks": [
+      {
+        "frequency_hz": 49.99997222413054,
+        "magnitude": 279251429.4408381,
+        "relative_to_max": 1.0
+      },
+      {
+        "frequency_hz": 50.05552774882401,
+        "magnitude": 174249.63841012333,
+        "relative_to_max": 0.0006239883489908497
+      },
+      {
+        "frequency_hz": 49.944416699437056,
+        "magnitude": 173436.9834427232,
+        "relative_to_max": 0.000621078229715803
+      },
+      {
+        "frequency_hz": 49.88886117474358,
+        "magnitude": 80186.79966311005,
+        "relative_to_max": 0.0002871491108341787
+      },
+      {
+        "frequency_hz": 50.111083273517494,
+        "magnitude": 80115.20948057511,
+        "relative_to_max": 0.00028689274622871084
+      },
+      {
+        "frequency_hz": 9949.994472601977,
+        "magnitude": 75176.3230794523,
+        "relative_to_max": 0.0002692065828632726
+      },
+      {
+        "frequency_hz": 10049.994417050239,
+        "magnitude": 70388.36286899907,
+        "relative_to_max": 0.00025206088652775
+      },
+      {
+        "frequency_hz": 4899.997277964792,
+        "magnitude": 62525.58222701166,
+        "relative_to_max": 0.00022390425127710319
+      }
+    ],
+    "magnitude_at_50hz": 279251429.4408381,
+    "magnitude_at_60hz": 999.5219566784925,
+    "fundamental": "50 Hz"
+  },
+  "fault_classes": {
+    "1": {
+      "class_name": "SLG A-G",
+      "n_bins_active": 602,
+      "n_intervals": 3,
+      "intervals": [
+        {
+          "bin_start": 600,
+          "bin_end": 800,
+          "t_start_bin_s": 6.0,
+          "t_end_bin_s": 8.01,
+          "t_start_s": 6.00006,
+          "t_end_s": 8.00036,
+          "duration_s": 2.0003,
+          "sample_start": 600006,
+          "sample_end_exclusive": 800036,
+          "n_samples": 200030,
+          "peak_dv_v": 34.444217681884766,
+          "peak_di_a": 8.060717582702637
+        },
+        {
+          "bin_start": 900,
+          "bin_end": 1100,
+          "t_start_bin_s": 9.0,
+          "t_end_bin_s": 11.01,
+          "t_start_s": 9.000060000000001,
+          "t_end_s": 11.00036,
+          "duration_s": 2.0002999999999993,
+          "sample_start": 900006,
+          "sample_end_exclusive": 1100036,
+          "n_samples": 200030,
+          "peak_dv_v": 34.44235610961914,
+          "peak_di_a": 7.149086952209473
+        },
+        {
+          "bin_start": 1600,
+          "bin_end": 1799,
+          "t_start_bin_s": 16.0,
+          "t_end_bin_s": 18.0,
+          "t_start_s": 16.00006,
+          "t_end_s": 18.0,
+          "duration_s": 1.9999399999999987,
+          "sample_start": 1600006,
+          "sample_end_exclusive": 1800000,
+          "n_samples": 199994,
+          "peak_dv_v": 34.38019943237305,
+          "peak_di_a": 8.825386047363281
+        }
+      ],
+      "total_active_s": 6.000539999999998,
+      "total_active_pct_of_18s": 33.33633333333333,
+      "recording_s": 18.0
+    },
+    "2": {
+      "class_name": "SLG B-G",
+      "n_bins_active": 602,
+      "n_intervals": 3,
+      "intervals": [
+        {
+          "bin_start": 600,
+          "bin_end": 800,
+          "t_start_bin_s": 6.0,
+          "t_end_bin_s": 8.01,
+          "t_start_s": 6.0000100000000005,
+          "t_end_s": 8.00703,
+          "duration_s": 2.00702,
+          "sample_start": 600001,
+          "sample_end_exclusive": 800703,
+          "n_samples": 200702,
+          "peak_dv_v": 263.78715658187866,
+          "peak_di_a": 9.563204765319824
+        },
+        {
+          "bin_start": 900,
+          "bin_end": 1100,
+          "t_start_bin_s": 9.0,
+          "t_end_bin_s": 11.01,
+          "t_start_s": 9.000010000000001,
+          "t_end_s": 11.00703,
+          "duration_s": 2.007019999999999,
+          "sample_start": 900001,
+          "sample_end_exclusive": 1100703,
+          "n_samples": 200702,
+          "peak_dv_v": 263.8047251701355,
+          "peak_di_a": 7.850627899169922
+        },
+        {
+          "bin_start": 1600,
+          "bin_end": 1799,
+          "t_start_bin_s": 16.0,
+          "t_end_bin_s": 18.0,
+          "t_start_s": 16.00001,
+          "t_end_s": 18.0,
+          "duration_s": 1.9999900000000004,
+          "sample_start": 1600001,
+          "sample_end_exclusive": 1800000,
+          "n_samples": 199999,
+          "peak_dv_v": 263.80515241622925,
+          "peak_di_a": 9.620807647705078
+        }
+      ],
+      "total_active_s": 6.014029999999999,
+      "total_active_pct_of_18s": 33.41127777777777,
+      "recording_s": 18.0
+    },
+    "3": {
+      "class_name": "SLG C-G",
+      "n_bins_active": 602,
+      "n_intervals": 3,
+      "intervals": [
+        {
+          "bin_start": 600,
+          "bin_end": 800,
+          "t_start_bin_s": 6.0,
+          "t_end_bin_s": 8.01,
+          "t_start_s": 6.0000100000000005,
+          "t_end_s": 8.00369,
+          "duration_s": 2.00368,
+          "sample_start": 600001,
+          "sample_end_exclusive": 800369,
+          "n_samples": 200368,
+          "peak_dv_v": 262.63218688964844,
+          "peak_di_a": 7.41036319732666
+        },
+        {
+          "bin_start": 900,
+          "bin_end": 1100,
+          "t_start_bin_s": 9.0,
+          "t_end_bin_s": 11.01,
+          "t_start_s": 9.000010000000001,
+          "t_end_s": 11.00369,
+          "duration_s": 2.0036799999999992,
+          "sample_start": 900001,
+          "sample_end_exclusive": 1100369,
+          "n_samples": 200368,
+          "peak_dv_v": 262.6426811218262,
+          "peak_di_a": 6.643148422241211
+        },
+        {
+          "bin_start": 1600,
+          "bin_end": 1799,
+          "t_start_bin_s": 16.0,
+          "t_end_bin_s": 18.0,
+          "t_start_s": 16.00001,
+          "t_end_s": 18.0,
+          "duration_s": 1.9999900000000004,
+          "sample_start": 1600001,
+          "sample_end_exclusive": 1800000,
+          "n_samples": 199999,
+          "peak_dv_v": 262.6446557044983,
+          "peak_di_a": 8.824577331542969
+        }
+      ],
+      "total_active_s": 6.00735,
+      "total_active_pct_of_18s": 33.37416666666667,
+      "recording_s": 18.0
+    },
+    "4": {
+      "class_name": "Three-phase A-B-C",
+      "n_bins_active": 939,
+      "n_intervals": 3,
+      "intervals": [
+        {
+          "bin_start": 600,
+          "bin_end": 714,
+          "t_start_bin_s": 6.0,
+          "t_end_bin_s": 7.15,
+          "t_start_s": 6.0000100000000005,
+          "t_end_s": 7.142440000000001,
+          "duration_s": 1.14243,
+          "sample_start": 600001,
+          "sample_end_exclusive": 714244,
+          "n_samples": 114243,
+          "peak_dv_v": 268.9577445983887,
+          "peak_di_a": 55.140549182891846
+        },
+        {
+          "bin_start": 800,
+          "bin_end": 923,
+          "t_start_bin_s": 8.0,
+          "t_end_bin_s": 9.24,
+          "t_start_s": 8.000010000000001,
+          "t_end_s": 9.231060000000001,
+          "duration_s": 1.2310499999999998,
+          "sample_start": 800001,
+          "sample_end_exclusive": 923106,
+          "n_samples": 123105,
+          "peak_dv_v": 269.0137931704521,
+          "peak_di_a": 89.80917930603027
+        },
+        {
+          "bin_start": 1100,
+          "bin_end": 1799,
+          "t_start_bin_s": 11.0,
+          "t_end_bin_s": 18.0,
+          "t_start_s": 11.000010000000001,
+          "t_end_s": 18.0,
+          "duration_s": 6.999989999999999,
+          "sample_start": 1100001,
+          "sample_end_exclusive": 1800000,
+          "n_samples": 699999,
+          "peak_dv_v": 269.0209771990776,
+          "peak_di_a": 144.09991455078125
+        }
+      ],
+      "total_active_s": 9.373469999999998,
+      "total_active_pct_of_18s": 52.074833333333316,
+      "recording_s": 18.0
+    }
+  },
+  "normal_match": {
+    "class_0_matched_normal_intervals": [
+      {
+        "t_start_s": 6.0000100000000005,
+        "t_end_s": 18.0,
+        "duration_s": 11.99999
+      }
+    ],
+    "class_0_matched_normal_total_s": 11.99999
+  }
+}

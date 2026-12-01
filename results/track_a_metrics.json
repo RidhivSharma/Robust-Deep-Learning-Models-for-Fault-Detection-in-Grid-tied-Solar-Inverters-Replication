@@ -1,0 +1,678 @@
+{
+  "generated_utc": "2026-12-01T12:37:30.276166+00:00",
+  "track": "A_paper_matched",
+  "device": {
+    "name": "NVIDIA GeForce GTX 1650",
+    "vram_gib": 3.999755859375,
+    "torch_version": "2.11.0+cu128",
+    "cuda_version": "12.8"
+  },
+  "dataset": {
+    "directory": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\data\\processed\\track_a_paper_matched",
+    "train_windows": 359984,
+    "val_windows": 89996,
+    "input_shape": [
+      100,
+      11
+    ],
+    "num_classes": 5,
+    "class_names": {
+      "0": "Normal",
+      "1": "SLG A-G",
+      "2": "SLG B-G",
+      "3": "SLG C-G",
+      "4": "Three-phase A-B-C"
+    }
+  },
+  "training_config": {
+    "loss": "CrossEntropyLoss()",
+    "optimizer": "Adam(lr=1e-3)",
+    "scheduler": "StepLR(step_size=5, gamma=0.5)",
+    "gradient_clipping": "clip_grad_norm_(model.parameters(), max_norm=1.0)",
+    "batch_size": 128,
+    "drop_last": true,
+    "epochs": 10,
+    "batches_per_epoch": 2812,
+    "iterations": 28120,
+    "seed": 42,
+    "dtype": "float32"
+  },
+  "evaluation": {
+    "split": "X_val / y_val",
+    "confusion_matrix_orientation": "rows=true label, columns=predicted label",
+    "latency_scope": "GPU forward pass only, full batches of 128"
+  },
+  "models": {
+    "lstm": {
+      "metrics": {
+        "accuracy": 0.4935663807280324,
+        "macro_precision": 0.5494432949007271,
+        "macro_recall": 0.49356774203505127,
+        "macro_f1": 0.48991635589496607,
+        "weighted_f1": 0.48991626594040344,
+        "val_loss": 1.030283018617483,
+        "per_class_f1": {
+          "0": 0.4477017655166379,
+          "1": 0.4743112434847357,
+          "2": 0.46944623121454887,
+          "3": 0.48182080507863223,
+          "4": 0.5763017341802756
+        },
+        "per_class_precision": {
+          "0": 0.36925297726452544,
+          "1": 0.7188804875296242,
+          "2": 0.49546380299944454,
+          "3": 0.6868572603866722,
+          "4": 0.476761946323369
+        },
+        "per_class_recall": {
+          "0": 0.5684760264459137,
+          "1": 0.3539085504750264,
+          "2": 0.4460247791543975,
+          "3": 0.3710555555555556,
+          "4": 0.7283737985443636
+        },
+        "per_class_support": {
+          "0": 17999,
+          "1": 17999,
+          "2": 17999,
+          "3": 18000,
+          "4": 17999
+        },
+        "confusion_matrix": {
+          "row_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "column_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "orientation": "rows=true label, columns=predicted label",
+          "matrix": [
+            [
+              10232,
+              651,
+              2309,
+              870,
+              3937
+            ],
+            [
+              4907,
+              6370,
+              2309,
+              876,
+              3537
+            ],
+            [
+              4892,
+              689,
+              8028,
+              879,
+              3511
+            ],
+            [
+              4929,
+              609,
+              2380,
+              6679,
+              3403
+            ],
+            [
+              2750,
+              542,
+              1177,
+              420,
+              13110
+            ]
+          ]
+        },
+        "n_val_samples": 89996,
+        "trainable_parameters": 20037,
+        "training_time_seconds": 312.8536427000072,
+        "pure_train_loop_seconds": 281.86549760052003,
+        "epochs": 10,
+        "batches_per_epoch": 2812,
+        "iterations": 28120,
+        "inference_latency_ms_per_batch128": 1.5637144733295059,
+        "inference_latency_ms_per_window": 0.012216519322886765,
+        "inference_latency_timed_batches": 698,
+        "inference_latency_scope": "GPU forward pass only (CUDA events, full 128-window batches)",
+        "model_path": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\models\\track_a\\lstm.pt"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "lr": 0.001,
+          "train_loss": 1.3004350261617013,
+          "train_acc": 0.4165907272403983,
+          "val_loss": 1.218572168309104,
+          "val_acc": 0.46046490955153563,
+          "train_seconds": 76.9055582000874,
+          "epoch_seconds": 80.42433600011282
+        },
+        {
+          "epoch": 2,
+          "lr": 0.001,
+          "train_loss": 1.2011394574708314,
+          "train_acc": 0.4573007423541963,
+          "val_loss": 1.1806719736489377,
+          "val_acc": 0.46160940486243834,
+          "train_seconds": 21.06897270004265,
+          "epoch_seconds": 23.83213150012307
+        },
+        {
+          "epoch": 3,
+          "lr": 0.001,
+          "train_loss": 1.1668555276577028,
+          "train_acc": 0.4691361797652916,
+          "val_loss": 1.1534530537632541,
+          "val_acc": 0.46976532290324013,
+          "train_seconds": 27.37283920007758,
+          "epoch_seconds": 31.030775000108406
+        },
+        {
+          "epoch": 4,
+          "lr": 0.001,
+          "train_loss": 1.1444810261979041,
+          "train_acc": 0.4720811477596017,
+          "val_loss": 1.1254537107732658,
+          "val_acc": 0.4734321525401129,
+          "train_seconds": 23.261739500099793,
+          "epoch_seconds": 26.17568330001086
+        },
+        {
+          "epoch": 5,
+          "lr": 0.001,
+          "train_loss": 1.115078816288396,
+          "train_acc": 0.476856996799431,
+          "val_loss": 1.0955199651111152,
+          "val_acc": 0.4817102982354771,
+          "train_seconds": 21.55864299996756,
+          "epoch_seconds": 24.13193989987485
+        },
+        {
+          "epoch": 6,
+          "lr": 0.0005,
+          "train_loss": 1.0801319325843541,
+          "train_acc": 0.4858641536273115,
+          "val_loss": 1.0766087169302607,
+          "val_acc": 0.4831214720654251,
+          "train_seconds": 21.842979199951515,
+          "epoch_seconds": 25.17192230001092
+        },
+        {
+          "epoch": 7,
+          "lr": 0.0005,
+          "train_loss": 1.067931471156701,
+          "train_acc": 0.48893414384779516,
+          "val_loss": 1.0597771080108562,
+          "val_acc": 0.48774389972887683,
+          "train_seconds": 22.508879500208423,
+          "epoch_seconds": 25.61313829990104
+        },
+        {
+          "epoch": 8,
+          "lr": 0.0005,
+          "train_loss": 1.0576386667925806,
+          "train_acc": 0.491587393314367,
+          "val_loss": 1.0530100953256274,
+          "val_acc": 0.4896995422018756,
+          "train_seconds": 22.240735800005496,
+          "epoch_seconds": 25.316363599849865
+        },
+        {
+          "epoch": 9,
+          "lr": 0.0005,
+          "train_loss": 1.0484073337586133,
+          "train_acc": 0.4938072323968706,
+          "val_loss": 1.0407010659550957,
+          "val_acc": 0.49322192097426554,
+          "train_seconds": 21.757051900029182,
+          "epoch_seconds": 24.846638600109145
+        },
+        {
+          "epoch": 10,
+          "lr": 0.0005,
+          "train_loss": 1.04193985313813,
+          "train_acc": 0.4946157094594595,
+          "val_loss": 1.030283018617483,
+          "val_acc": 0.4935663807280324,
+          "train_seconds": 23.348098600050434,
+          "epoch_seconds": 26.309344799956307
+        }
+      ],
+      "architecture": {
+        "layers": "LSTM(input_size=11, hidden_size=64, batch_first=True) -> last timestep -> Dropout(0.3) -> Linear(64, 5)",
+        "dropout": 0.3
+      }
+    },
+    "bilstm": {
+      "metrics": {
+        "accuracy": 0.500100004444642,
+        "macro_precision": 0.5163433783462421,
+        "macro_recall": 0.5001007210277114,
+        "macro_f1": 0.5026848106773251,
+        "weighted_f1": 0.5026844200869791,
+        "val_loss": 0.9946757586109696,
+        "per_class_f1": {
+          "0": 0.4426233158890992,
+          "1": 0.46747031198588135,
+          "2": 0.48999063981400404,
+          "3": 0.4675332419056705,
+          "4": 0.6458065437919703
+        },
+        "per_class_precision": {
+          "0": 0.369359994053371,
+          "1": 0.5063504406428201,
+          "2": 0.5366402116402117,
+          "3": 0.5045039248487968,
+          "4": 0.6648623205460108
+        },
+        "per_class_recall": {
+          "0": 0.5521417856547586,
+          "1": 0.43413522973498525,
+          "2": 0.4508028223790211,
+          "3": 0.4356111111111111,
+          "4": 0.627812656258681
+        },
+        "per_class_support": {
+          "0": 17999,
+          "1": 17999,
+          "2": 17999,
+          "3": 18000,
+          "4": 17999
+        },
+        "confusion_matrix": {
+          "row_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "column_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "orientation": "rows=true label, columns=predicted label",
+          "matrix": [
+            [
+              9938,
+              1918,
+              2199,
+              1985,
+              1959
+            ],
+            [
+              4717,
+              7814,
+              2171,
+              2031,
+              1266
+            ],
+            [
+              4699,
+              1948,
+              8114,
+              2003,
+              1235
+            ],
+            [
+              4691,
+              1904,
+              2328,
+              7841,
+              1236
+            ],
+            [
+              2861,
+              1848,
+              308,
+              1682,
+              11300
+            ]
+          ]
+        },
+        "n_val_samples": 89996,
+        "trainable_parameters": 145669,
+        "training_time_seconds": 1179.3549343000632,
+        "pure_train_loop_seconds": 1081.371751899831,
+        "epochs": 10,
+        "batches_per_epoch": 2812,
+        "iterations": 28120,
+        "inference_latency_ms_per_batch128": 8.999283637563273,
+        "inference_latency_ms_per_window": 0.07030690341846307,
+        "inference_latency_timed_batches": 698,
+        "inference_latency_scope": "GPU forward pass only (CUDA events, full 128-window batches)",
+        "model_path": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\models\\track_a\\bilstm.pt"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "lr": 0.001,
+          "train_loss": 1.3013513544375663,
+          "train_acc": 0.4181882334637269,
+          "val_loss": 1.2207732035364647,
+          "val_acc": 0.44668651940086224,
+          "train_seconds": 91.83179819979705,
+          "epoch_seconds": 102.47759000002407
+        },
+        {
+          "epoch": 2,
+          "lr": 0.001,
+          "train_loss": 1.1665994272928997,
+          "train_acc": 0.46462704480796585,
+          "val_loss": 1.1494169741282172,
+          "val_acc": 0.46517623005466907,
+          "train_seconds": 104.31696720002219,
+          "epoch_seconds": 113.65413409983739
+        },
+        {
+          "epoch": 3,
+          "lr": 0.001,
+          "train_loss": 1.1196112297846277,
+          "train_acc": 0.47480941056187764,
+          "val_loss": 1.1043361430433285,
+          "val_acc": 0.477065647362105,
+          "train_seconds": 105.13968880008906,
+          "epoch_seconds": 114.64279809989966
+        },
+        {
+          "epoch": 4,
+          "lr": 0.001,
+          "train_loss": 1.081616884635319,
+          "train_acc": 0.4831025515647226,
+          "val_loss": 1.070439133428352,
+          "val_acc": 0.48516600737810567,
+          "train_seconds": 105.04977019992657,
+          "epoch_seconds": 116.46949449996464
+        },
+        {
+          "epoch": 5,
+          "lr": 0.001,
+          "train_loss": 1.0579652297886812,
+          "train_acc": 0.48902582681365575,
+          "val_loss": 1.0631322162756098,
+          "val_acc": 0.4821103160140451,
+          "train_seconds": 141.08309630001895,
+          "epoch_seconds": 149.9907760999631
+        },
+        {
+          "epoch": 6,
+          "lr": 0.0005,
+          "train_loss": 1.0230900640804772,
+          "train_acc": 0.4991081747866287,
+          "val_loss": 1.0273724743946802,
+          "val_acc": 0.49285523801057823,
+          "train_seconds": 100.99383580009453,
+          "epoch_seconds": 109.63561960007064
+        },
+        {
+          "epoch": 7,
+          "lr": 0.0005,
+          "train_loss": 1.010525981337892,
+          "train_acc": 0.5017141936344239,
+          "val_loss": 1.006624173374143,
+          "val_acc": 0.49893328592381886,
+          "train_seconds": 97.87746709981002,
+          "epoch_seconds": 107.15257009980269
+        },
+        {
+          "epoch": 8,
+          "lr": 0.0005,
+          "train_loss": 1.00350075852057,
+          "train_acc": 0.5036034183854907,
+          "val_loss": 1.0087203026411296,
+          "val_acc": 0.4992332992577448,
+          "train_seconds": 125.26340959989466,
+          "epoch_seconds": 136.5767895001918
+        },
+        {
+          "epoch": 9,
+          "lr": 0.0005,
+          "train_loss": 0.9989046743126376,
+          "train_acc": 0.5036617620910384,
+          "val_loss": 1.0070843976960457,
+          "val_acc": 0.4982999244410863,
+          "train_seconds": 110.62758470000699,
+          "epoch_seconds": 120.35175399994478
+        },
+        {
+          "epoch": 10,
+          "lr": 0.0005,
+          "train_loss": 0.9946813319477215,
+          "train_acc": 0.5050592327524893,
+          "val_loss": 0.9946757586109696,
+          "val_acc": 0.500100004444642,
+          "train_seconds": 99.18813400017098,
+          "epoch_seconds": 108.40118469996378
+        }
+      ],
+      "architecture": {
+        "layers": "LSTM(input_size=11, hidden_size=128, batch_first=True, bidirectional=True) -> last timestep -> Linear(256, 5)",
+        "dropout": 0.0
+      }
+    },
+    "cnn_lstm": {
+      "metrics": {
+        "accuracy": 0.4979221298724388,
+        "macro_precision": 0.5250417764987516,
+        "macro_recall": 0.49792336240902274,
+        "macro_f1": 0.4986725192175829,
+        "weighted_f1": 0.49867228868251867,
+        "val_loss": 1.0189903388288721,
+        "per_class_f1": {
+          "0": 0.4309186598776261,
+          "1": 0.46804415170381064,
+          "2": 0.4872230633748416,
+          "3": 0.4779252855819697,
+          "4": 0.6292514355496661
+        },
+        "per_class_precision": {
+          "0": 0.3503809623212608,
+          "1": 0.5102295081967213,
+          "2": 0.5488721804511278,
+          "3": 0.6246973365617433,
+          "4": 0.5910288949629051
+        },
+        "per_class_recall": {
+          "0": 0.5595310850602812,
+          "1": 0.43230179454414136,
+          "2": 0.4380243346852603,
+          "3": 0.387,
+          "4": 0.6727595977554308
+        },
+        "per_class_support": {
+          "0": 17999,
+          "1": 17999,
+          "2": 17999,
+          "3": 18000,
+          "4": 17999
+        },
+        "confusion_matrix": {
+          "row_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "column_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "orientation": "rows=true label, columns=predicted label",
+          "matrix": [
+            [
+              10071,
+              1939,
+              2002,
+              1061,
+              2926
+            ],
+            [
+              5271,
+              7781,
+              2028,
+              1116,
+              1803
+            ],
+            [
+              5274,
+              1872,
+              7884,
+              1119,
+              1850
+            ],
+            [
+              5347,
+              1858,
+              2029,
+              6966,
+              1800
+            ],
+            [
+              2780,
+              1800,
+              421,
+              889,
+              12109
+            ]
+          ]
+        },
+        "n_val_samples": 89996,
+        "trainable_parameters": 22213,
+        "training_time_seconds": 288.37461300008,
+        "pure_train_loop_seconds": 254.16504290001467,
+        "epochs": 10,
+        "batches_per_epoch": 2812,
+        "iterations": 28120,
+        "inference_latency_ms_per_batch128": 1.8553865886690966,
+        "inference_latency_ms_per_window": 0.014495207723977317,
+        "inference_latency_timed_batches": 698,
+        "inference_latency_scope": "GPU forward pass only (CUDA events, full 128-window batches)",
+        "model_path": "C:\\Users\\ridhi\\OneDrive\\Desktop\\solar-inverter-fault-dataset-main\\solar-inverter-fault-dataset-main\\models\\track_a\\cnn_lstm.pt"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "lr": 0.001,
+          "train_loss": 1.3468616703156895,
+          "train_acc": 0.3920419185633001,
+          "val_loss": 1.222391062230236,
+          "val_acc": 0.45418685274901105,
+          "train_seconds": 29.90390819986351,
+          "epoch_seconds": 33.972680600127205
+        },
+        {
+          "epoch": 2,
+          "lr": 0.001,
+          "train_loss": 1.1881002281629514,
+          "train_acc": 0.46386857663584635,
+          "val_loss": 1.1792198104632474,
+          "val_acc": 0.4618871949864438,
+          "train_seconds": 27.473846500040963,
+          "epoch_seconds": 30.680523399962112
+        },
+        {
+          "epoch": 3,
+          "lr": 0.001,
+          "train_loss": 1.1389918639132512,
+          "train_acc": 0.47455380956614507,
+          "val_loss": 1.1309757579448005,
+          "val_acc": 0.4742877461220499,
+          "train_seconds": 27.579839499900118,
+          "epoch_seconds": 31.1156442000065
+        },
+        {
+          "epoch": 4,
+          "lr": 0.001,
+          "train_loss": 1.1087589306309078,
+          "train_acc": 0.4822885179587482,
+          "val_loss": 1.0981441042922253,
+          "val_acc": 0.48134361527178987,
+          "train_seconds": 25.26384470006451,
+          "epoch_seconds": 28.610657900106162
+        },
+        {
+          "epoch": 5,
+          "lr": 0.001,
+          "train_loss": 1.0786174899907743,
+          "train_acc": 0.48695045785917496,
+          "val_loss": 1.072985312929047,
+          "val_acc": 0.48702164540646253,
+          "train_seconds": 27.839239900000393,
+          "epoch_seconds": 32.07000030018389
+        },
+        {
+          "epoch": 6,
+          "lr": 0.0005,
+          "train_loss": 1.046846364695012,
+          "train_acc": 0.4951241331792319,
+          "val_loss": 1.045219112520266,
+          "val_acc": 0.4934885994933108,
+          "train_seconds": 26.497894100146368,
+          "epoch_seconds": 29.411341600120068
+        },
+        {
+          "epoch": 7,
+          "lr": 0.0005,
+          "train_loss": 1.0358234406746978,
+          "train_acc": 0.4965966171763869,
+          "val_loss": 1.0386388393247217,
+          "val_acc": 0.4919107515889595,
+          "train_seconds": 22.243880199966952,
+          "epoch_seconds": 25.20811970019713
+        },
+        {
+          "epoch": 8,
+          "lr": 0.0005,
+          "train_loss": 1.0274301543301911,
+          "train_acc": 0.49840527204836416,
+          "val_loss": 1.0362117684010934,
+          "val_acc": 0.4939108404817992,
+          "train_seconds": 22.180259600048885,
+          "epoch_seconds": 25.222161300014704
+        },
+        {
+          "epoch": 9,
+          "lr": 0.0005,
+          "train_loss": 1.021379697564486,
+          "train_acc": 0.4995721461593172,
+          "val_loss": 1.0200421762358343,
+          "val_acc": 0.4979221298724388,
+          "train_seconds": 22.832929600030184,
+          "epoch_seconds": 26.00060460017994
+        },
+        {
+          "epoch": 10,
+          "lr": 0.0005,
+          "train_loss": 1.0142785614703491,
+          "train_acc": 0.5008751555832148,
+          "val_loss": 1.0189903388288721,
+          "val_acc": 0.4979221298724388,
+          "train_seconds": 22.349400599952787,
+          "epoch_seconds": 26.081716699991375
+        }
+      ],
+      "architecture": {
+        "layers": "Conv1d(11, 16, kernel_size=5, padding=2) -> ReLU -> LSTM(input_size=16, hidden_size=64, batch_first=True) -> last timestep -> Linear(64, 5)",
+        "dropout": 0.0,
+        "max_pooling": false
+      }
+    }
+  }
+}

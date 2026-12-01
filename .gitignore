@@ -1,0 +1,120 @@
+# =============================================================================
+# Solar Inverter Fault Dataset - Git ignore rules
+# Large datasets and model weights are distributed via Zenodo (see README.md).
+# Source code, lightweight metrics, figures, and docs remain tracked.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Raw datasets and large binary data
+# -----------------------------------------------------------------------------
+# Raw downloads and raw tabular data (dataset itself is hosted on Zenodo)
+data/raw/
+data/*.csv
+data/**/*.csv
+
+# NumPy / HDF5 / columnar caches and exports
+*.mat
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.parquet
+*.feather
+*.arrow
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# -----------------------------------------------------------------------------
+# Model checkpoints and heavy artifacts
+# -----------------------------------------------------------------------------
+# Entire models directory: weights, exports, and generated artifacts.
+# Note: this also ignores the small models/inference_raspi.py source file.
+models/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.pickle
+*.joblib
+*.safetensors
+*.tflite
+*.pb
+
+# -----------------------------------------------------------------------------
+# Python and virtual environments
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.tox/
+.nox/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.ipynb_checkpoints/
+
+# -----------------------------------------------------------------------------
+# Logs and temporary files
+# -----------------------------------------------------------------------------
+*.log
+results/*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+.cache/
+
+# -----------------------------------------------------------------------------
+# Secrets and environment files
+# -----------------------------------------------------------------------------
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*secret*
+*credential*
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+.aws/
+.azure/
+.gcloud/
+.netrc
+
+# -----------------------------------------------------------------------------
+# OS and IDE metadata
+# -----------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.zed/
+*.swp
+*.swo
+*~
